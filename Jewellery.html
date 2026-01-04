@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Featured Products - Watch Store</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f8f9fa;
+    }
+    .product-card {
+      transition: 0.4s;
+    }
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    }
+    .product-img {
+      height: 280px;
+      object-fit: cover;
+    }
+    .badge-custom {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Back Button -->
+<div class="container my-4">
+  <a href="product.html" class="btn btn-light border rounded-pill px-4 fw-semibold">
+    <i class="fas fa-arrow-left text-primary me-2"></i> Back to Home
+  </a>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-3" href="#">Shopiverse</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto fw-semibold">
+        <li class="nav-item"><a class="nav-link" href="Watch.html">Watch</a></li>
+        <li class="nav-item"><a class="nav-link" href="Clothes.html">Clothes</a></li>
+        <li class="nav-item"><a class="nav-link" href="Jewellery.html">Jewellery</a></li>
+        <li class="nav-item"><a class="nav-link" href="Electronics.html">Electronics</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Products Section -->
+<section class="container py-5">
+  <div class="mb-5">
+    <h2 class="fw-bold display-6">Featured Products</h2>
+    <div class="bg-primary rounded" style="width:90px;height:5px;"></div>
+  </div>
+
+  <div class="row g-4">
+
+    <!-- Product 1 -->
+    <div class="col-sm-6 col-lg-4 col-xl-3">
+      <div class="card product-card position-relative h-100">
+        <span class="badge bg-danger badge-custom">Hot Sale</span>
+        <img src="https://nayabjewellery.com/cdn/shop/files/Rang-Rasiya-Noratan-Bridal-Necklace-Set-NJ-1007-Nayab-Jewellery-19688529.jpg?v=1735480867"
+             class="card-img-top product-img">
+        <div class="card-body d-flex flex-column">
+          <small class="text-primary fw-bold text-uppercase">Luxury Watch</small>
+          <h5 class="fw-bold mt-2">Prime Silver Edition</h5>
+          <div class="mb-3">
+            <span class="fs-4 fw-bold">$123</span>   
+          </div>
+           <p class="text-blue-600">Code#000028</p>
+
+          <a href="contact.html" class="btn btn-primary mt-auto fw-bold">
+            <i class="fas fa-shopping-cart me-2"></i>Order Now
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-sm-6 col-lg-4 col-xl-3">
+      <div class="card product-card h-100">
+        <img src="https://www.lalueur.pk/cdn/shop/files/Secondary24.jpg?v=1755457956"
+             class="card-img-top product-img">
+        <div class="card-body d-flex flex-column">
+          <small class="text-primary fw-bold text-uppercase">Footwear</small>
+          <h5 class="fw-bold mt-2">Nike Air Max Pro</h5>
+          <span class="fs-4 fw-bold mb-3">$199</span>
+          <p class="text-blue-600">Code#000029</p>
+          <a href="contact.html" class="btn btn-primary mt-auto fw-bold">
+            <i class="fas fa-shopping-cart me-2"></i>Order Now
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col-sm-6 col-lg-4 col-xl-3">
+      <div class="card product-card h-100">
+        <span class="badge bg-primary badge-custom">New</span>
+        <img src="https://jadeno.pk/cdn/shop/files/04017013_01.jpg?v=1717239669"
+             class="card-img-top product-img">
+        <div class="card-body d-flex flex-column">
+          <small class="text-primary fw-bold text-uppercase">Electronics</small>
+          <h5 class="fw-bold mt-2">Premium Headphone</h5>
+          <span class="fs-4 fw-bold mb-3">$89</span>
+          <p class="text-blue-600">Code#000030</p>
+          <a href="contact.html" class="btn btn-primary mt-auto fw-bold">
+            <i class="fas fa-shopping-cart me-2"></i>Order Now
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="col-sm-6 col-lg-4 col-xl-3">
+      <div class="card product-card h-100">
+        <img src="https://alita.pk/cdn/shop/articles/31DF71A4-61F1-4F21-A50A-5A55400EFCDC_1445x.webp?v=1696490882"
+             class="card-img-top product-img">
+        <div class="card-body d-flex flex-column">
+          <small class="text-primary fw-bold text-uppercase">Accessories</small>
+          <h5 class="fw-bold mt-2">Smart Watch Series 7</h5>
+          <span class="fs-4 fw-bold mb-3">$250</span>
+          <p class="text-blue-600">Code#000031</p>
+          <a href="contact.html" class="btn btn-primary mt-auto fw-bold">
+            <i class="fas fa-shopping-cart me-2"></i>Order Now
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
